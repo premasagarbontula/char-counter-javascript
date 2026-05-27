@@ -8,20 +8,15 @@
   </head>
   <body>
     <div id="container">
-      <div id="count">
-        <span id="hours"></span>
-        :
-        <span id="minutes"></span>
-        :
-        <span id="seconds"></span>
-      </div>
       <div>
-        <button id="startBtn">Start</button>
-        <button id="stopBtn">Stop</button>
-        <button id="resetBtn">Reset</button>
+        <input id="input" type="text" placeholder="Enter text" />
+        <button id="check-btn">Check</button>
       </div>
-    </div>
 
-    <script src="app.js"></script>
+      <br />
+      <p>Character Count : <span id="char-count">0</span></p>
+      <p>Word Count : <span id="word-count">0</span></p>
+    </div>
+    <script src="app.js" defer></script>
   </body>
 </html>

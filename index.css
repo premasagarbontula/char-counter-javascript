@@ -1,50 +1,41 @@
 * {
-  margin: 0;
   padding: 0;
+  margin: 0;
   box-sizing: border-box;
-  font-family: sans-serif;
 }
-
 body {
+  font-family: sans-serif;
   min-height: 100vh;
-  background-color: azure;
+  background-color: beige;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
-  flex-direction: column;
 }
 #container {
-  min-width: 300px;
-  background-color: black;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
-  flex-direction: column;
-  padding: 1rem 2rem;
-  border-radius: 1rem;
-  height: 300px;
-  box-shadow: 0 5px 10px wheat;
 }
-#count {
-  font-size: 2rem;
+#input {
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  background-color: black;
+  color: azure;
+}
+#input::placeholder {
   color: azure;
 }
 button {
-  padding: 5px 10px;
-  border-radius: 5px;
-  outline: none;
-  border: none;
-  margin: 10px;
-  font-size: 1rem;
+  padding: 3px 8px;
+  background-color: bisque;
   cursor: pointer;
+  outline: none;
+  border-radius: 3px;
 }
-
-#startBtn {
-  background-color: aquamarine;
-}
-#stopBtn {
-  background-color: yellow;
-}
-#resetBtn {
-  background-color: tomato;
+button:hover {
+  transform: translateY(-1.5px);
 }
